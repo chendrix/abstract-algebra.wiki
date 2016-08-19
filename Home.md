@@ -91,6 +91,9 @@ Welcome to the abstract-algebra wiki!
 111101
 ```
 
+`C_3`: Hamming Code, code in `B^7` with 4 information positions and:
+- `a_5 = a_2 + a_3 + a_4`
+
 `sphere of radius k about a codeword`: `S_k(a)` the set of all words in `B^n` whose distance from `a` is no greater than `k` (`S_k(a) = {x: d(a, x) <= k}`
 
 ***
@@ -111,6 +114,14 @@ E(a_1,a_2,a_3) = (a_1,a_2,a_3)x(0 1 0 0 1)
 (0 0 1 0 0 1)
 ```
 
+`C_3`:
+```
+(1 0 0 0 0 1 1)
+(0 1 0 0 1 0 1)
+(0 0 1 0 1 1 0)
+(0 0 0 1 1 1 1)
+```
+
 ***
 
 `parity check matrix`: a matrix representation of the parity check equations
@@ -126,4 +137,11 @@ E(a_1,a_2,a_3) = (a_1,a_2,a_3)x(0 1 0 0 1)
 (0 1 0 1 0 0)
 (1 1 0 0 1 0)
 (1 1 1 0 0 1)
+```
+
+`C_3`:
+```
+(0 1 1 1 1 0 0)
+(1 0 1 1 0 1 0)
+(1 1 0 1 0 0 1)
 ```
