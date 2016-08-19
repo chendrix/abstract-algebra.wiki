@@ -63,9 +63,11 @@ Welcome to the abstract-algebra wiki!
 
 `distance`: the weight of `a+b`, or number of differences
 
-`code` and `codeword`: a set of elements in `B^n`, preferably with the greatest mutual distance
+`code`: a subset of `B^n`
 
-`C_1`: 
+`group code`: a code which is a subgroup of `B^n`
+
+`C_1`: code in `B^5` such that `a_4 = a_1 + a_3`, `a_5 = a_1 + a_2 + a_3`
 ```
 00000
 00111
@@ -90,3 +92,31 @@ Welcome to the abstract-algebra wiki!
 ```
 
 `sphere of radius k about a codeword`: `S_k(a)` the set of all words in `B^n` whose distance from `a` is no greater than `k` (`S_k(a) = {x: d(a, x) <= k}`
+
+***
+
+`generator matrix`: a representation of how to generate each bit in code from information-bits
+
+`C_1`: `(a_1, a_2, a_3, a_1 + a_3, a_1 + a_2 + a_3)`
+```
+                               (1 0 0 1 1)
+E(a_1,a_2,a_3) = (a_1,a_2,a_3)x(0 1 0 0 1)
+                               (0 0 1 1 1)
+```
+
+`C_2`:
+```
+(1 0 0 0 1 1)
+(0 1 0 1 1 1)
+(0 0 1 0 0 1)
+```
+
+***
+
+`parity check matrix`: a matrix representation of the parity check equations
+
+`C_1`: `a_1 + a_3 = a_4 => a_1 + a_3 + a_4 = 0` and `a_1 + a_2 + a_3 = a_5 => a_1 + a_2 + a_3 + a_5 = 0`
+```
+(1 0 1 1 0)x(a_1,a_2,a_3,a_4,a_5)
+(1 1 1 0 1)
+```
