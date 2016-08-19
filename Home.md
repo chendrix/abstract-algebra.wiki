@@ -1,7 +1,9 @@
 Welcome to the abstract-algebra wiki!
 
 ## Definitions
-`group`: a set and a binary operator (a -> a -> a, the group operation) with the following properties
+`operation`: a rule which assigns to each ordered pair `(a, b)` in `A` exactly one element `a*b` in `A`
+
+`group`: a set and a binary operator (`a -> a -> a`, the group operation) with the following properties
 - `closure`: if `a` and `b` are two elements in `G`, then `a*b` is also an element
 - `associativity`: `(a*b)*c = a*(b*c)`
 - `identity`: there exists an element `e` such that for every element `a` in `G`, `a*e = e*a = a` holds
@@ -21,16 +23,18 @@ Welcome to the abstract-algebra wiki!
 - These are all isomorphic to `Zn` where `n = |G|`
 
 ## Group Examples
-`Z`: integers under addition
+`Z`: integers, `+`
 
-`Zn`: the group of integers `(0..n-1)` under addition-modulo-n 
+`Zn`: the group of integers `(0..n-1)` under *addition modulo n*
 
-`Q`: rationals under addition
+`Q`: rationals, `+`
 
-`R`: reals under addition
+`R`: reals, `+`
 
-`Z*`: integers w/o 0 under multiplication
+`Z*`: non-zero integers, `*`
 
-`R*`: reals w/o 0 under multiplication
+`Q*`: non-zero rationals, `*`
+
+`R*`: non-zero reals, `*`
 
 ## Concepts
