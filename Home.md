@@ -28,6 +28,8 @@ Welcome to the abstract-algebra wiki!
 `cyclic group`: a group which has a single generator, of finite and infinite varieties
 - These are all isomorphic to `Z_n` where `n = |G|`
 
+`cayley diagram`: a way to represent every finite group, where there is *one point for every element* and *arrows represent result of multiplying by a generator`
+
 `index`: number of cosets of a subgroup
 
 ## Group Examples
