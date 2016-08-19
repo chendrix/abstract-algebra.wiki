@@ -67,7 +67,9 @@ Welcome to the abstract-algebra wiki!
 
 `group code`: a code which is a subgroup of `B^n`
 
-`C_1`: code in `B^5` such that `a_4 = a_1 + a_3`, `a_5 = a_1 + a_2 + a_3`
+`C_1`: code in `B^5` such that 
+- `a_4 = a_1 + a_3`
+- `a_5 = a_1 + a_2 + a_3`
 ```
 00000
 00111
@@ -79,7 +81,10 @@ Welcome to the abstract-algebra wiki!
 11101
 ```
 
-`C_2`: code in `B^6` such that `a_4 = a_2`, `a_5 = a_1 + a_2`, `a_6 = a_1 + a_2 + a_3`
+`C_2`: code in `B^6` such that 
+- `a_4 = a_2`
+- `a_5 = a_1 + a_2`
+- `a_6 = a_1 + a_2 + a_3`
 ```
 000000
 001001
@@ -93,6 +98,9 @@ Welcome to the abstract-algebra wiki!
 
 `C_3`: Hamming Code, code in `B^7` with 4 information positions and:
 - `a_5 = a_2 + a_3 + a_4`
+- `a_6 = a_1 + a_3 + a_4`
+- `a_7 = a_1 + a_2 + a_4`
+
 
 `sphere of radius k about a codeword`: `S_k(a)` the set of all words in `B^n` whose distance from `a` is no greater than `k` (`S_k(a) = {x: d(a, x) <= k}`
 
