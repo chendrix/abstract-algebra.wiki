@@ -1,10 +1,13 @@
 Welcome to the abstract-algebra wiki!
 
-Z = integers under addition
-Q = rationals under addition
-R = reals under addition
+Z: integers under addition
 
-Z* = integers w/o 0 under multiplication
-R* = reals w/o 0 under multiplication
+Q: rationals under addition
 
-index = number of cosets of a subgroup
+R: reals under addition
+
+Z*: integers w/o 0 under multiplication
+
+R*: reals w/o 0 under multiplication
+
+index: number of cosets of a subgroup
